@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CRUD Sinh Viên</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1>Quản lý Sinh Viên (CRUD)</h1>
+
+    <div class="form-container">
+        <input type="hidden" id="studentId" />
+        <input type="text" id="name" placeholder="Nhập tên sinh viên" />
+        <input type="text" id="avatar" placeholder="Nhập URL avatar" />
+        <button id="saveBtn">Thêm sinh viên</button>
+        <button id="cancelBtn" class="hidden">Huỷ</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Avatar</th>
+                <th>Tên</th>
+                <th>Created At</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody id="studentList"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
