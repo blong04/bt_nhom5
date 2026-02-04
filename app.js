@@ -19,17 +19,17 @@ function renderStudents(students) {
     studentList.innerHTML = "";
     students.forEach(student => {
         studentList.innerHTML += `
-            <tr>
-                <td>${student.id}</td>
-                <td><img src="${student.avatar}" /></td>
-                <td>${student.name}</td>
-                <td>${new Date(student.createdAt).toLocaleString()}</td>
-                <td>
-                    <button onclick="editStudent('${student.id}', '${student.name}', '${student.avatar}')">Sửa</button>
-                    <button onclick="deleteStudent('${student.id}')">Xoá</button>
-                </td>
-            </tr>
-        `;
+    <tr>
+        <td data-label="ID">${student.id}</td>
+        <td data-label="Avatar"><img src="${student.avatar}" /></td>
+        <td data-label="Tên">${student.name}</td>
+        <td data-label="Created At">${new Date(student.createdAt).toLocaleString()}</td>
+        <td data-label="Hành động">
+            <button onclick="editStudent('${student.id}', '${student.name}', '${student.avatar}')">Sửa</button>
+            <button onclick="deleteStudent('${student.id}')">Xoá</button>
+        </td>
+    </tr>
+`;
     });
 }
 
